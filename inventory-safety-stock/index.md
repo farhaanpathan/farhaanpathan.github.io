@@ -1,3 +1,8 @@
+---
+layout: default
+title: OM 620 Project — Inventory Exploration & Safety Stock Analysis
+---
+
 # OM 620 Project: Inventory Exploration & Safety Stock Analysis
 
 ## Project Overview
