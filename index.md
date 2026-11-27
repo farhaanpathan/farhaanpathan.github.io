@@ -92,4 +92,4 @@ Developed a personal e-portfolio using GitHub Pages and the Jekyll Minimal theme
 
 Combined transaction data cleaning, inventory exploration, and parametric vs. non-parametric safety stock analysis across 486 MTS SKUs from Assignments 1 and 2.
 
-[View OM 620 Project](./inventory-safety-stock/)
+[View Project](./inventory-safety-stock/)
