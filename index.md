@@ -87,3 +87,9 @@ Supported public-sector communications and digital content initiatives by combin
 Developed a personal e-portfolio using GitHub Pages and the Jekyll Minimal theme to showcase my professional experience, education, certifications, and technical skills. Documented the development process, including repository setup, website customization, Markdown formatting, and publishing.
 
 [View E-Portfolio Development Guide](./portfolio-development-guide/)
+
+### Inventory Exploration & Safety Stock Analysis
+
+Combined transaction data cleaning, inventory exploration, and parametric vs. non-parametric safety stock analysis across 486 MTS SKUs from Assignments 1 and 2.
+
+[View OM 620 Project](./om620-inventory-safety-stock/)
