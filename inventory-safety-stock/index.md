@@ -33,6 +33,6 @@ In OM 620, we combined **Assignment 1** and **Assignment 2** into one notebook (
 
 ## References
 1. Databricks. (2020, April 22). *"How a Fresh Approach to Safety Stock Analysis Can Optimize Inventory."* Retrieved November 20, 2026, from [https://www.databricks.com/blog/2020/04/22/how-a-fresh-approach-to-safety-stock-analysis-can-optimize-inventory.html](https://www.databricks.com/blog/2020/04/22/how-a-fresh-approach-to-safety-stock-analysis-can-optimize-inventory.html)
-2. SciPy. (n.d.). *"scipy.stats.mquantiles."* Retrieved November 20, 2026, from [https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.mquantiles.html](https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.mquantiles.html)
+2. SciPy. (n.d.). *"scipy.stats.mquantiles."* Retrieved November 20, 2026, from [https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.mstats.mquantiles.html](https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.mstats.mquantiles.html)
 3. pandas development team. (n.d.). *"pandas.Series.str.startswith"* [Documentation]. Retrieved from [https://pandas.pydata.org/docs/reference/api/pandas.Series.str.startswith.html](https://pandas.pydata.org/docs/reference/api/pandas.Series.str.startswith.html)
 4. pandas development team. (n.d.). *"pandas.DataFrame.sort_values"* [Documentation]. Retrieved from [https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.sort_values.html](https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.sort_values.html)
