@@ -6,16 +6,21 @@ layout: default
 
 ## Professional Summary
 
-Business Analyst with experience supporting technology, risk, governance, and process improvement initiatives within regulated pharmaceutical environments at Amgen and Gilead Sciences. Experienced in partnering with business leadership, technical teams, and cross-functional stakeholders to translate business needs into requirements, testing strategies, actionable insights, and clear communications. Currently pursuing a Master of Science in Supply Chain Analytics, building on a background in business analysis, data analytics, systems implementation, and communications.
+Detail-oriented business and supply chain professional with pharmaceutical industry experience at Amgen and Gilead Sciences,
+supporting supplier coordination, operational processes, issue resolution, and cross-functional initiatives within regulated
+environments. Brings strong analytical and problem-solving skills, with experience in data analysis, process improvement,
+documentation accuracy, and stakeholder communication. Proficient in Excel, Power BI, and Tableau, with the ability to evaluate
+operational data, identify discrepancies, coordinate resolutions, and support informed business decisions. Currently pursuing a Master
+of Science in Supply Chain Management & Analytics, with a focus on applying analytical and operational capabilities to procurement,
+purchasing, and supply chain management.
 
 ## Core Competencies
 
-- **Business Analysis:** Requirements Gathering, Functional Requirements, Process Analysis, Acceptance Criteria
-- **Risk & Governance:** Risk & Impact Analysis, Process & System Dependency Analysis, User & System Governance, Audit-Ready Documentation
-- **Program & Project Support:** Cross-Functional Coordination, Issue & Risk Tracking, Status Reporting, Agile Delivery, Jira
-- **Analytics & Reporting:** Power BI, Excel, SQL, Tableau, Metrics & Trend Analysis
-- **Stakeholder Communication:** Executive-Ready Reporting, Cross-Functional Communication, Presentation, Requirements Translation
-- **Technology & Process Improvement:** Systems Implementation, Testing & Validation, Process Improvement, AI-Assisted Analysis
+- **Purchasing & Supplier Management::** Vendor Coordination · Supplier Relationship Management · Negotiation Support · Sourcing Analysis · RFP/RFQ Support · Contracting Database Management · Market Research
+- **Planning & Inventory:** Demand Forecasting · S&OP · Inventory Management · Statistical Process Control · Metrics & Trend Analysis
+- **ERP, Data & Tools:** SAP · Excel · Power BI · SQL · Python · R · Tableau · Database Management · Jira · ServiceNow · Microsoft Office (Word, PowerPoint, Outlook)
+- **Process Improvement & Documentation:** Issue Escalation & Resolution · Process Mapping · SOPs · Process Standardization · Documentation & Audit Readiness · Continuous Improvement
+- **Communication & Project Management:** Cross-Functional Collaboration · Stakeholder Engagement · Status Reporting · Project Management · Written & Verbal Communication
 
 ## Projects
 
@@ -31,42 +36,46 @@ Combined transaction data cleaning, inventory exploration, and parametric vs. no
 
 [View Project](./inventory-safety-stock/)
 
+### Transportation Cost Estimation & Forecasting
+
+Framed a Qualcomm logistics case around shipment-to-invoice billing lag, explored 2022–2024 shipping and invoice records in Python (`pandas` and `plotnine`), and built a four-page Power BI dashboard covering cost visibility, billing delays, and seasonal forecasting.
+
+[View Project](./transportation-cost-forecasting/)
+
 ## Professional Experience
-**Business Analyst | Jan 2025 – Present**
+**Business Systems Analyst | Jan 2025 – Present**
 
-Support Amgen's Global Patient Safety Organization, partnering with Signal & Risk Management, business leadership, IT teams, and a third-party technology vendor on the ASPIRE (Amgen Safety Platform for Intelligent Regulatory Excellence) initiative. Support implementation of a next-generation safety platform designed to integrate data, automate processes, enable analytics, and provide unified workflows supporting signal management and product safety.
+Support Amgen's Global Patient Safety Organization on the ASPIRE (Amgen Safety Platform for Intelligent Regulatory Excellence) initiative, working with business leadership, IT teams, and a third-party technology vendor to implement a next-generation safety platform.
 
-- Translate business needs into functional requirements and system documentation, serving as a liaison between Global Safety stakeholders, IT teams, business leadership, and a third-party vendor throughout system implementation.
-- Coordinate end-to-end user acceptance testing for the transition from a legacy system to a new safety platform, enabling end users to identify issues, provide feedback, and gain hands-on experience before production deployment.
-- Identify and escalate system issues including calculation, workflow, and validation errors; facilitate stakeholder discussions, coordinate vendor resolution, document findings, and validate fixes prior to production release.
-- Facilitate meetings with end users and business leadership to surface operational issues and translate stakeholder feedback into actionable system and process improvements.
-- Manage system issues and testing activities through Jira and ServiceNow, maintaining visibility into priorities, defects, resolution status, and dependencies across cross-functional teams.
-- Detected and escalated a critical system calculation error that generated inaccurate drug mortality rates; coordinated with business stakeholders, IT, and the vendor to investigate, document, validate, and test the correction before production, preventing inaccurate safety information from progressing through the reporting process and mitigating significant data and patient safety risks.
-- Develop and maintain audit-ready testing and validation documentation, supporting traceability and governance throughout the system implementation lifecycle.
-- Accelerated production implementation by incorporating end-user feedback and driving resolution of critical system issues before go-live, improving system readiness and user adoption.
-- Apply generative AI tools to streamline requirements development, meeting-note synthesis, documentation, and release-note creation, reducing time spent on repetitive documentation while maintaining human review and validation.
+- Serve as the liaison between business stakeholders, IT, leadership, and an external vendor/supplier, translating business needs into clear requirements and documentation
+- Coordinate with the external vendor to resolve issues, align requirements, document findings, and validate fixes before production release
+- Participate in scope negotiations with the vendor, aligning business, IT, and vendor priorities on requirements, defect resolution, and release readiness
+- Detected and escalated a critical calculation error affecting drug mortality rates; coordinated business, IT, and vendor teams to investigate, document, and test the correction before go-live, mitigating significant data and patient safety risk
+- Track priorities, defects, resolution status, and cross-functional dependencies in Jira and ServiceNow, proactively communicating risks and status to stakeholders
+- Coordinate end-to-end user acceptance testing for the transition from a legacy system to the new platform, gathering feedback that accelerated production implementation and improved user adoption
+- Develop and maintain audit-ready testing, validation, and process documentation supporting traceability and governance
+- Facilitate meetings with end users and leadership to surface operational issues and turn feedback into process and system improvements
 
 ### Gilead Sciences, Inc.
 **Learning Management Systems (LMS) Administrator | Apr 2024 – Dec 2024**
 
-Support Quality Systems within Gilead's Quality Assurance organization, administering enterprise learning systems and partnering with teams across the PDM organization, including External Quality Operations, Analytical Development Operations, Quality Information Systems, and Packaging Engineering Operations, to support employee training, program reporting, and learning initiatives within a regulated pharmaceutical environment.
+Supported Quality Systems within Gilead's Quality Assurance organization, administering enterprise learning systems and supporting reporting and process improvement across a regulated pharmaceutical environment.
 
-- Developed a Power BI dashboard tracking training completion and user satisfaction, providing Learning & Development leadership with consolidated visibility into program performance and enabling more informed decisions regarding whether to continue or discontinue training initiatives.
-- Analyzed training and user feedback data to identify trends and provide management with actionable insights for program improvement and stakeholder discussions.
-- Partnered with cross-functional stakeholders to design and implement interactive, SCORM-compliant onboarding learning paths incorporating gamification and achievement badges, providing new employees with a more engaging alternative to traditional video-based training.
-- Supported the PDM organization's Decisions@Gilead initiative by providing learning technology and program support to leaders and managers, partnering with IT to resolve user authentication issues during a two-factor authentication transition and ensure seamless participant access.
-- Partnered with business and technical stakeholders to gather requirements and implement learning-system enhancements, improving system usability and alignment with organizational needs.
-- Analyzed operational data and stakeholder feedback to identify workflow opportunities and support continuous improvement across learning programs and systems.
+- Managed the enterprise learning management system database, maintaining accurate user, curriculum, and training records and data integrity to support reliable reporting
+- Developed Power BI dashboards and reports tracking training completion and user satisfaction, providing leadership with insights to support data-driven decisions
+- Analyzed operational metrics and user feedback to identify trends, communicate actionable insights, and recommend workflow improvements
+- Gathered requirements, documented configuration standards, and implemented system enhancements that improved usability and documentation consistency
+- Documented process maps and improvements to support continuous improvement across learning programs
+- Partnered with IT to resolve user authentication issues during a two-factor authentication transition for the Decisions@Gilead initiative
 
 ### County of Riverside
 **Professional Communications Intern | Jan 2023 – Jun 2023**
 
 Supported public-sector communications and digital content initiatives by combining stakeholder communication, data analysis, and reporting to improve the clarity and usability of public-facing information.
 
-- Analyzed website user data and error reports to identify recurring issues and inform content and usability improvements.
-- Applied data analysis and visualization techniques to translate user information into actionable insights and improve the clarity of public-facing content.
-- Prepared performance reports and summarized findings for stakeholders, helping translate data into insights that informed operational improvement discussions.
-- Collaborated with cross-functional teams on a Diversity, Equity, and Inclusion (DEI) initiative, developing a public-facing webpage to introduce the program and its impact on the county while providing community members with access to DEI programs, statistics, and cultural diversity resources.
+- Analyzed website user data and error reports to identify recurring issues and inform usability improvements
+- Applied data analysis and visualization to turn user information into actionable insights and performance reports for stakeholders
+- Collaborated with cross-functional teams on a Diversity, Equity, and Inclusion (DEI) initiative, developing a public-facing webpage
 
 ## Education & Certifications
 
