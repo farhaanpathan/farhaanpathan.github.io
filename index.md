@@ -17,6 +17,20 @@ Business Analyst with experience supporting technology, risk, governance, and pr
 - **Stakeholder Communication:** Executive-Ready Reporting, Cross-Functional Communication, Presentation, Requirements Translation
 - **Technology & Process Improvement:** Systems Implementation, Testing & Validation, Process Improvement, AI-Assisted Analysis
 
+## Projects
+
+### E-Portfolio Development Guide
+
+Developed a personal e-portfolio using GitHub Pages and the Jekyll Minimal theme to showcase my professional experience, education, certifications, and technical skills. Documented the development process, including repository setup, website customization, Markdown formatting, and publishing.
+
+[View E-Portfolio Development Guide](./portfolio-development-guide/)
+
+### Inventory Exploration & Safety Stock Analysis
+
+Combined transaction data cleaning, inventory exploration, and parametric vs. non-parametric safety stock analysis across 486 MTS SKUs from Assignments 1 and 2.
+
+[View Project](./inventory-safety-stock/)
+
 ## Professional Experience
 **Business Analyst | Jan 2025 – Present**
 
@@ -79,17 +93,3 @@ Supported public-sector communications and digital content initiatives by combin
 - **Event Coordinator & Videographer:** Freelancer
 - **Community Volunteer & Language Instructor**
 - **Data analytics training in Tableau, Power BI, and SQL**
-
-## Projects
-
-### E-Portfolio Development Guide
-
-Developed a personal e-portfolio using GitHub Pages and the Jekyll Minimal theme to showcase my professional experience, education, certifications, and technical skills. Documented the development process, including repository setup, website customization, Markdown formatting, and publishing.
-
-[View E-Portfolio Development Guide](./portfolio-development-guide/)
-
-### Inventory Exploration & Safety Stock Analysis
-
-Combined transaction data cleaning, inventory exploration, and parametric vs. non-parametric safety stock analysis across 486 MTS SKUs from Assignments 1 and 2.
-
-[View Project](./inventory-safety-stock/)
