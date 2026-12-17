@@ -6,7 +6,7 @@ title: OM 621 - Transportation Cost Estimation & Forecasting
 # OM 621: Transportation Cost Estimation and Forecasting at Qualcomm
 
 ## Executive Summary
-This repository brings together my work across **OM 621 Assignments 1 to 3** for a **Transportation Cost Estimation and Forecasting** case centered on **Qualcomm**, a San Diego-based technology company. Instead of keeping problem framing, data analysis, and dashboard design separate, I approached the assignments by combining three parts:
+This repository brings together my work across OM 621 Assignments 1 to 3 for a Transportation Cost Estimation and Forecasting case centered on Qualcomm, a San Diego-based technology company. Instead of keeping problem framing, data analysis, and dashboard design separate, I approached the assignments by combining three parts:
 
 * **Storytelling Narratives**: Defined the business problem around billing lag between shipments and invoices, identified what the Director of Supply Chain and logistics and finance leaders need, and put together a 3-minute story and 7-point storyboard to walk through the issue and solution.
 * **Python Notebook Analysis (`notebook/Assignment_2.ipynb`)**: Explored `tr_data_22_24.csv` (2022–2024 shipping and invoice transactions) using `pandas` and `plotnine`, handled missing values carefully, created a delay variable from shipping and invoice dates, compared billing lags by region and transportation mode, and grouped noisy daily totals into monthly small-multiples time series.
