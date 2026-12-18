@@ -62,4 +62,43 @@ From there, I looked at historical trends, compared them against existing foreca
 6. **What Will Future Costs Look Like?**: Compares past transportation costs against projected future expenses.
 7. **What Does This Mean for the Business?**: Brings together a "See" summary of what happened, "Budget" inputs for the next quarter, and a "Plan" for decision-making.
 
+## OM 621 Assignment 2: Exploratory Data Analysis & Visualizations
+
+For Assignment 2, I dug into `tr_data_22_24.csv` (2022–2024 shipping and invoice records) in Python with pandas and plotnine to see where shipments were happening, how delays behaved, and what trends showed up over time:
+
+* **Site & Region Volume:** I checked task counts across each site and region and saw that US77 had the highest volume, which helped me understand how activity was spread out.
+* **Transportation Modes:** I looked at how often each mode was used, with ground options like less_truck_load and truck_load making up a big share of the shipments.
+* **Billing Delay & Amounts:** I calculated the days between shipping and invoicing, checked how skewed the delays were, and plotted them against invoice amounts to see if bigger bills took longer.
+* **Daily vs. Monthly Trends:** Since the day-to-day chart was really noisy, I grouped the data into a cleaner time series so the overall patterns were easier to spot.
+
+### Site & Mode Charts
+
+![Site Task Volume](./images/q2_site_tasks.png)
+![Site Volume by Region](./images/q2_site_by_region.png)
+![Transportation Modes](./images/q2_transport_modes.png)
+
+### Delay & Invoice Charts
+
+![Invoicing Delay Histogram](./images/q3_delay_histogram.png)
+![Delay vs. Invoice Amount](./images/q3_delay_vs_amount.png)
+![Delay by Transportation Mode](./images/q4_delay_by_mode.png)
+
+### Time Series Charts
+
+![Initial Daily Series](./images/q5_initial_daily.png)
+![Invoice Time Series](./images/q5_invoice_timeseries.png)
+
+## OM 621 Assignment 3: Power BI Dashboard & Forecasting
+
+For Assignment 3, I brought the shipping, site, and division tables into Power BI to build a four-page dashboard for tracking costs, invoicing delays, and forecasts:
+
+* **Data & Model Setup:** I loaded the CSV files into Power BI, cleaned up the headers and mode labels, linked the tables together, and added a whole-number Delay field (invoice_date - shipping_date) so I could measure billing lag consistently.
+* **Overview & Delay Analysis:** I put together an overview view with slicers and built delay visuals, including error bars and small-multiple histograms, to see how billing lag behaves across sites, divisions, and modes.
+* **Forecasting & Definitions:** I added a forecasting view to project transportation costs by mode and included a dedicated definitions page so anyone reviewing the report can check the terms and metrics used.
+
+![Power BI Dashboard - Overview](./images/Overview.png)
+![Power BI Dashboard - Delay Analysis](./images/Delay_Analysis.png)
+![Power BI Dashboard - Cost Forecasting](./images/Cost_Forecasting.png)
+![Power BI Dashboard - Data, Terms, and Definitions](./images/Data_Terms_and_Definitions.png)
+
 **Repository:** [OM621-Projects Repository](https://github.com/farhaanpathan/OM621-Projects)
