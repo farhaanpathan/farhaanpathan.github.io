@@ -92,7 +92,7 @@ For Assignment 2, I dug into `tr_data_22_24.csv` (2022–2024 shipping and invoi
 
 For Assignment 3, I brought the shipping, site, and division tables into Power BI to build a four-page dashboard for tracking costs, invoicing delays, and forecasts:
 
-* **Data & Model Setup:** I loaded the CSV files into Power BI, cleaned up the headers and mode labels, linked the tables together, and added a whole-number Delay field (invoice_date - shipping_date) so I could measure billing lag consistently.
+* **Data & Model Setup:** I loaded the CSV files into Power BI, cleaned up the headers and mode labels, linked the tables together, and added a whole number Delay field (invoice_date - shipping_date) so I could measure billing lag consistently.
 * **Overview & Delay Analysis:** I put together an overview view with slicers and built delay visuals, including error bars and small-multiple histograms, to see how billing lag behaves across sites, divisions, and modes.
 * **Forecasting & Definitions:** I added a forecasting view to project transportation costs by mode and included a dedicated definitions page so anyone reviewing the report can check the terms and metrics used.
 
